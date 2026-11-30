@@ -122,6 +122,15 @@ Add a build-time remark plugin that annotates external Markdown links, with a CS
 ### 32 — Custom Astro Integration & Build Metrics
 Create a local Astro integration that reports generated page sizes after a static build, plus a native interactive report viewer using CSS meter styling.
 
+### 33 — Custom Content Loader for a Tool Directory
+Add a curated tool directory to the knowledge hub from a local JSON feed, using the Content Layer loader contract rather than importing JSON directly in a page.
+
+### 34 — Custom Client Directive & Study Timer
+Create an Astro integration with a custom hydration directive that starts a React study timer only when the browser is idle, with a bounded fallback.
+
+### 35 — Conditional HTTP Resource API
+Expose the public tool directory from Task 33 as an on-demand JSON endpoint that supports conditional GET, and add a small refreshable dashboard.
+
 ## Rule
 
 Try the task before opening `solution.md`.
