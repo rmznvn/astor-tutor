@@ -64,6 +64,10 @@ Work in this order:
 - 31 Markdown External Link Policy
 - 32 Custom Astro Integration & Build Metrics
 
+- 33 Custom Content Loader for a Tool Directory
+- 34 Custom Client Directive & Study Timer
+- 35 Conditional HTTP Resource API
+
 New tasks continue the same project rather than creating a new Astro app.
 
 ## Local setup
