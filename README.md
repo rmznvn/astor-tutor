@@ -68,6 +68,10 @@ Work in this order:
 - 34 Custom Client Directive & Study Timer
 - 35 Conditional HTTP Resource API
 
+- 36 Typed Glossary & Native Popovers
+- 37 Server-rendered CSV Export & Download Controls
+- 38 Astro Sessions & Study Preferences
+
 New tasks continue the same project rather than creating a new Astro app.
 
 ## Local setup

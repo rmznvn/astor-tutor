@@ -131,6 +131,15 @@ Create an Astro integration with a custom hydration directive that starts a Reac
 ### 35 — Conditional HTTP Resource API
 Expose the public tool directory from Task 33 as an on-demand JSON endpoint that supports conditional GET, and add a small refreshable dashboard.
 
+### 36 — Typed Glossary & Native Popovers
+Add a glossary to the knowledge hub with static term pages and contextual definitions.
+
+### 37 — Server-rendered CSV Export & Download Controls
+Allow readers to export a filtered public glossary as a spreadsheet-friendly CSV without hydrating a UI.
+
+### 38 — Astro Sessions & Study Preferences
+Add server-persisted study preferences with a no-JavaScript POST/redirect/GET workflow.
+
 ## Rule
 
 Try the task before opening `solution.md`.
