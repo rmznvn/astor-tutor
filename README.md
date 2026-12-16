@@ -72,6 +72,10 @@ Work in this order:
 - 37 Server-rendered CSV Export & Download Controls
 - 38 Astro Sessions & Study Preferences
 
+- 39 Accessible Learning Dashboard
+- 40 Internationalized Content Fallbacks
+- 41 Secure Content Preview Workflow
+
 New tasks continue the same project rather than creating a new Astro app.
 
 ## Local setup

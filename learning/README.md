@@ -140,6 +140,15 @@ Allow readers to export a filtered public glossary as a spreadsheet-friendly CSV
 ### 38 — Astro Sessions & Study Preferences
 Add server-persisted study preferences with a no-JavaScript POST/redirect/GET workflow.
 
+### 39 — Accessible Learning Dashboard
+Compose typed progress cards from derived build-time data, organize CSS with cascade layers, and progressively enhance an accessible unfinished-track filter.
+
+### 40 — Internationalized Content Fallbacks
+Resolve translated content by stable keys, generate localized routes and honest fallback pages with language-aware metadata and logical CSS.
+
+### 41 — Secure Content Preview Workflow
+Add an isolated on-demand editor preview with runtime-only draft data, scoped expiring server authorization, private cache headers, and a reduced-motion entry transition.
+
 ## Rule
 
 Try the task before opening `solution.md`.
