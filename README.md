@@ -76,6 +76,10 @@ Work in this order:
 - 40 Internationalized Content Fallbacks
 - 41 Secure Content Preview Workflow
 
+- 42 Typed SVG Icon System & Navigation
+- 43 Release History with Page Partials
+- 44 Live Content Collections & Workshop Availability
+
 New tasks continue the same project rather than creating a new Astro app.
 
 ## Local setup
