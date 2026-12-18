@@ -149,6 +149,15 @@ Resolve translated content by stable keys, generate localized routes and honest 
 ### 41 — Secure Content Preview Workflow
 Add an isolated on-demand editor preview with runtime-only draft data, scoped expiring server authorization, private cache headers, and a reduced-motion entry transition.
 
+### 42 — Typed SVG Icon System & Navigation
+Create a typed registry of local SVG components, accessible icon semantics, route-aware navigation and CSS color mixing.
+
+### 43 — Release History with Page Partials
+Extend the release archive with bounded server-rendered HTML fragments, progressive load-more links, failure recovery, and scoped decorative CSS.
+
+### 44 — Live Content Collections & Workshop Availability
+Use Astro live loaders for request-time workshop data with validation, distinct availability/error states, and a registered CSS percentage property.
+
 ## Rule
 
 Try the task before opening `solution.md`.
