@@ -158,6 +158,15 @@ Extend the release archive with bounded server-rendered HTML fragments, progress
 ### 44 — Live Content Collections & Workshop Availability
 Use Astro live loaders for request-time workshop data with validation, distinct availability/error states, and a registered CSS percentage property.
 
+### 45 — Component Pattern Catalog with Glob Imports
+Discover local Astro UI patterns at build time and display an accessible component catalog using CSS subgrid.
+
+### 46 — Portable Help Center Integration
+Package a reusable help page with Astro injectRoute and responsive fluid typography.
+
+### 47 — Server-rendered Resource Print Edition
+Generate a dedicated static print edition from existing resources with Astro render, scoped print CSS and progressive print controls.
+
 ## Rule
 
 Try the task before opening `solution.md`.
