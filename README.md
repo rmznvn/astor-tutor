@@ -80,6 +80,10 @@ Work in this order:
 - 43 Release History with Page Partials
 - 44 Live Content Collections & Workshop Availability
 
+- 45 Component Pattern Catalog with Glob Imports
+- 46 Portable Help Center Integration
+- 47 Server-rendered Resource Print Edition
+
 New tasks continue the same project rather than creating a new Astro app.
 
 ## Local setup
