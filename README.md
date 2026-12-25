@@ -84,6 +84,10 @@ Work in this order:
 - 46 Portable Help Center Integration
 - 47 Server-rendered Resource Print Edition
 
+- 48 Local Variable Fonts & Reading Controls
+- 49 Legacy Resource Redirects & Recovery
+- 50 Astro Component Contract Tests
+
 New tasks continue the same project rather than creating a new Astro app.
 
 ## Local setup
