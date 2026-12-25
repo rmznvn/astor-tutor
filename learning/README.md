@@ -167,6 +167,15 @@ Package a reusable help page with Astro injectRoute and responsive fluid typogra
 ### 47 — Server-rendered Resource Print Edition
 Generate a dedicated static print edition from existing resources with Astro render, scoped print CSS and progressive print controls.
 
+### 48 — Local Variable Fonts & Reading Controls
+Configure Astro Fonts API with a local variable font, fluid reader typography, a native size chooser and measured loading performance.
+
+### 49 — Legacy Resource Redirects & Recovery
+Validate old resource aliases, serve true HTTP redirects and meaningful 404 recovery using named CSS Grid areas.
+
+### 50 — Astro Component Contract Tests
+Render a shared Astro-only resource preview with the experimental Container API and verify semantic markup, escaped text and optional slots with Vitest.
+
 ## Rule
 
 Try the task before opening `solution.md`.
