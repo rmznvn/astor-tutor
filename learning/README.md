@@ -176,6 +176,15 @@ Validate old resource aliases, serve true HTTP redirects and meaningful 404 reco
 ### 50 — Astro Component Contract Tests
 Render a shared Astro-only resource preview with the experimental Container API and verify semantic markup, escaped text and optional slots with Vitest.
 
+### 51 — Optimistic Study Progress & Conflict Resolution (Middle+)
+Extend the private study dashboard with session-scoped SQLite revisions, atomic compare-and-swap writes, optimistic form enhancement and CSS entry transitions.
+
+### 52 — Resilient CMS Content Synchronization (Advanced)
+Separate CMS acquisition from static rendering with validated atomic snapshots, conditional HTTP requests, bounded stale fallback, tests and an accessible scroll-snap shelf.
+
+### 53 — Adaptive Rendering & Performance Regression Pipeline (Advanced / senior-oriented)
+Prerender an editorial insights page, hydrate a bounded comparison island on visibility, animate native disclosure with intrinsic-size CSS, and gate production payload and layout stability in CI.
+
 ## Rule
 
 Try the task before opening `solution.md`.

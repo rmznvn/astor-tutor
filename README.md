@@ -87,6 +87,9 @@ Work in this order:
 - 48 Local Variable Fonts & Reading Controls
 - 49 Legacy Resource Redirects & Recovery
 - 50 Astro Component Contract Tests
+- 51 Optimistic Study Progress & Conflict Resolution
+- 52 Resilient CMS Content Synchronization
+- 53 Adaptive Rendering & Performance Regression Pipeline
 
 New tasks continue the same project rather than creating a new Astro app.
 
