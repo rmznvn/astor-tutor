@@ -91,6 +91,10 @@ Work in this order:
 - 52 Resilient CMS Content Synchronization
 - 53 Adaptive Rendering & Performance Regression Pipeline
 
+- 54 Secure Resource Embed & CSP Boundary
+- 55 Versioned Search Index & Race-safe Retrieval
+- 56 Release Manifest & Deployment Integrity Gate
+
 New tasks continue the same project rather than creating a new Astro app.
 
 ## Local setup
