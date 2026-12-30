@@ -185,6 +185,15 @@ Separate CMS acquisition from static rendering with validated atomic snapshots, 
 ### 53 — Adaptive Rendering & Performance Regression Pipeline (Advanced / senior-oriented)
 Prerender an editorial insights page, hydrate a bounded comparison island on visibility, animate native disclosure with intrinsic-size CSS, and gate production payload and layout stability in CI.
 
+### 54 — Secure Resource Embed & CSP Boundary (Middle+ · 2–3 hours)
+Publish a shareable, isolated resource card for partner websites without exposing private study state.
+
+### 55 — Versioned Search Index & Race-safe Retrieval (Advanced · 3–4 hours)
+Scale the resource search from Task 11 using a bounded, versioned static index and a worker with stale-response protection.
+
+### 56 — Release Manifest & Deployment Integrity Gate (Advanced / senior-oriented · 3–4 hours)
+Prevent broken knowledge-hub releases by checking generated routes and immutable assets before publication.
+
 ## Rule
 
 Try the task before opening `solution.md`.
