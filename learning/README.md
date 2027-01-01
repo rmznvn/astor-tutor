@@ -194,6 +194,15 @@ Scale the resource search from Task 11 using a bounded, versioned static index a
 ### 56 — Release Manifest & Deployment Integrity Gate (Advanced / senior-oriented · 3–4 hours)
 Prevent broken knowledge-hub releases by checking generated routes and immutable assets before publication.
 
+### 57 — Resumable Learning Drafts & Schema Migration (Middle+ · 2–3 hours)
+Add a browser-local editor with IndexedDB upgrades, revision-safe autosaving, recovery interactions and CSS anchor positioning.
+
+### 58 — Dependency-aware Learning Paths & Cycle Detection (Advanced · 3–4 hours)
+Validate prerequisite graphs in the Content Layer, derive deterministic learning levels and build an accessible completion simulator with named CSS Grid lines.
+
+### 59 — Privacy-aware Performance Monitoring (Advanced / senior-oriented · 3–4 hours)
+Add opt-in Web Vitals collection, bounded deduplicated telemetry, coarse aggregate reporting and relative-color CSS decoration.
+
 ## Rule
 
 Try the task before opening `solution.md`.
