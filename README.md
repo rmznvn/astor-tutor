@@ -94,6 +94,9 @@ Work in this order:
 - 54 Secure Resource Embed & CSP Boundary
 - 55 Versioned Search Index & Race-safe Retrieval
 - 56 Release Manifest & Deployment Integrity Gate
+- 57 Resumable Learning Drafts & Schema Migration
+- 58 Dependency-aware Learning Paths & Cycle Detection
+- 59 Privacy-aware Performance Monitoring
 
 New tasks continue the same project rather than creating a new Astro app.
 
